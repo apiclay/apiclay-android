@@ -23,7 +23,7 @@ dependencyResolutionManagement {
 In your app's `build.gradle.kts`:
 
 ```kotlin
-implementation("com.github.apiclay:apiclay-android:1.0.0")
+implementation("com.github.apiclay:apiclay-android:1.0.1")
 ```
 
 ## Before you start

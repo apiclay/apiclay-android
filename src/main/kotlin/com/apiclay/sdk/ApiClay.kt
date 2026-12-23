@@ -706,6 +706,9 @@ class ApiClayClient(
             }
             throw buildApiError(resp, errJson, defaultCode = "API_ERROR", defaultMessage = "HTTP ${resp.status}")
         }
+        // Never reached: the loop only ends by returning or throwing. Kotlin 1.9 needs a final value here.
+        @Suppress("UNREACHABLE_CODE")
+        throw IllegalStateException("unreachable")
     }
 
     /**
